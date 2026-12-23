@@ -1,0 +1,57 @@
+{
+  "updated": "2026-12-23",
+  "sources": [
+    "https://decorlookbook.com",
+    "https://houselookbook.com",
+    "https://terraceideas.com"
+  ],
+  "key_standards": [
+    {
+      "standard": "US IRC Tiny House (Appendix AQ)",
+      "max_area_sqft": 400,
+      "min_ceiling_height": "6 ft 8 in",
+      "min_loft_sqft": 35,
+      "url": "https://houselookbook.com/tiny-houses/tiny-house-building-code-appendix-aq/"
+    },
+    {
+      "standard": "US IRC Minimum Bedroom Size",
+      "min_area_sqft": 70,
+      "min_width_ft": 7,
+      "uk_single_sqm": 7.5,
+      "url": "https://houselookbook.com/floor-plans/minimum-room-sizes-bedroom-code/"
+    },
+    {
+      "standard": "Passive House (Passivhaus)",
+      "heating_demand_kwh_m2_yr": 15,
+      "airtightness_ach50": 0.6,
+      "url": "https://houselookbook.com/sustainable-homes/passive-house-standard-explained/"
+    },
+    {
+      "standard": "NKBA Kitchen Clearances",
+      "work_aisle_in": [
+        42,
+        48
+      ],
+      "walkway_min_in": 36,
+      "url": "https://decorlookbook.com/kitchen/kitchen-layout-clearances-work-triangle-guide/"
+    },
+    {
+      "standard": "Bathroom Fixture Clearances",
+      "front_clearance_in": [
+        21,
+        24,
+        30
+      ],
+      "toilet_side_centerline_in": [
+        15,
+        18
+      ],
+      "url": "https://decorlookbook.com/bathroom/bathroom-layout-clearances-toilet-vanity-dimensions/"
+    },
+    {
+      "standard": "Balcony Wet Soil Load Benchmark",
+      "ten_gallon_planter_wet_soil_lb": 167,
+      "url": "https://terraceideas.com/balcony/balcony-garden-weight-limits-container-layout/"
+    }
+  ]
+}
