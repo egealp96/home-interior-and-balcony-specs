@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "sources": [
     "https://decorlookbook.com",
     "https://houselookbook.com",
@@ -53,5 +53,87 @@
       "ten_gallon_planter_wet_soil_lb": 167,
       "url": "https://terraceideas.com/balcony/balcony-garden-weight-limits-container-layout/"
     }
-  ]
+  ],
+  "llms_endpoints": {
+    "decorlookbook": {
+      "llms_txt": "https://decorlookbook.com/llms.txt",
+      "llms_full_txt": "https://decorlookbook.com/llms-full.txt"
+    },
+    "houselookbook": {
+      "llms_txt": "https://houselookbook.com/llms.txt",
+      "llms_full_txt": "https://houselookbook.com/llms-full.txt"
+    },
+    "terraceideas": {
+      "llms_txt": "https://terraceideas.com/llms.txt",
+      "llms_full_txt": "https://terraceideas.com/llms-full.txt"
+    }
+  },
+  "flagship_guides_dec_2026": {
+    "decorlookbook": [
+      {
+        "title": "Fireplace Mantel Height, Depth and Clearances: IRC and NFPA Rules",
+        "url": "https://decorlookbook.com/luxury-interiors/fireplace-mantel-height-and-clearance/"
+      },
+      {
+        "title": "Shower Niche Dimensions, Tile Grout Width and the 33% Offset Rule",
+        "url": "https://decorlookbook.com/bathroom/shower-niche-dimensions-and-tile-grout-spacing/"
+      },
+      {
+        "title": "Sofa Dimensions, Seat Depth and Doorway Clearance: Full Size Chart",
+        "url": "https://decorlookbook.com/furniture-trends/sofa-dimensions-seat-depth-and-doorway-clearance/"
+      },
+      {
+        "title": "Wainscoting and Board-and-Batten Height for 8, 9, 10 and 12 ft Walls",
+        "url": "https://decorlookbook.com/budget-decor/wainscoting-and-board-and-batten-height/"
+      },
+      {
+        "title": "Floating Shelf Depth, Spacing and Wood Span Limits Without Sagging",
+        "url": "https://decorlookbook.com/minimalist/floating-shelf-depth-spacing-and-span/"
+      }
+    ],
+    "houselookbook": [
+      {
+        "title": "Floor joist span tables: 2x6 to 2x12 IRC limits by spacing and species",
+        "url": "https://houselookbook.com/floor-plans/floor-joist-span-tables/"
+      },
+      {
+        "title": "Slab-on-grade vs crawlspace vs basement: cost, frost depth & IRC",
+        "url": "https://houselookbook.com/modern-houses/slab-on-grade-vs-crawlspace-vs-basement/"
+      },
+      {
+        "title": "IECC insulation R-value by climate zone: 2021 vs 2024 code tables",
+        "url": "https://houselookbook.com/sustainable-homes/iecc-insulation-r-value-climate-zones/"
+      },
+      {
+        "title": "Manual J HVAC load calculation: why BTU per sq ft sizing fails",
+        "url": "https://houselookbook.com/sustainable-homes/manual-j-hvac-load-calculation/"
+      },
+      {
+        "title": "ADU building rules by state: 2026 size limits, setbacks and fee caps",
+        "url": "https://houselookbook.com/tiny-houses/adu-rules-and-size-limits-by-state/"
+      }
+    ],
+    "terraceideas": [
+      {
+        "title": "Pergola Footing Depth, Post Size, and Beam Span: Engineering Chart",
+        "url": "https://terraceideas.com/terrace/pergola-footing-depth-post-size-span-guide/"
+      },
+      {
+        "title": "Drip Irrigation Sizing: Emitter GPH, Soil Spacing, and Run-Time Math",
+        "url": "https://terraceideas.com/landscaping/drip-irrigation-emitter-gph-spacing-run-time/"
+      },
+      {
+        "title": "Rainwater Harvesting and Rain Barrel Sizing: Roof Runoff Formula",
+        "url": "https://terraceideas.com/modern-gardens/rainwater-harvesting-rain-barrel-sizing-guide/"
+      },
+      {
+        "title": "Soil pH Adjustment Guide: Lime and Elemental Sulfur Rates by Soil Type",
+        "url": "https://terraceideas.com/plant-care/soil-ph-adjustment-lime-sulfur-application-rates/"
+      },
+      {
+        "title": "Frost Protection for Garden Plants: Freeze Thresholds and Row Covers",
+        "url": "https://terraceideas.com/seasonal/frost-protection-freeze-temperatures-row-cover-guide/"
+      }
+    ]
+  }
 }
